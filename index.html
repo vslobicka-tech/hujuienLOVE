@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6eee6">
+<meta name="description" content="Наша маленькая зимняя сказка — новогодний подарок для Аруушки от V.">
+<title>Our Little Winter Fairytale — для Аруушки</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<audio id="fairytaleAudio" preload="none" loop src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Tchaikovsky_-_Dance_of_the_Sugar_Plum_Fairy_-_The_Nutcracker.ogg"></audio>
+<canvas id="snow" aria-hidden="true"></canvas><div class="grain" aria-hidden="true"></div><div class="cursor-glow" aria-hidden="true"></div>
+
+<section class="cover" id="cover" aria-label="Обложка нашей сказки">
+  <div class="cover-top"><span class="mini-brand">A <i>✦</i> V</span><span class="cover-edition">A PRIVATE CHRISTMAS EDITION · № 02</span></div>
+  <div class="cover-ornament ornament-top">✦　✧　❄　✧　✦</div>
+  <div class="cover-copy">
+    <p class="eyebrow"><span></span> OUR LITTLE WINTER FAIRYTALE <span></span></p>
+    <p class="script-intro">Для моей любимой</p>
+    <h1>Аруушка,<br><em>это наша</em><br>зимняя сказка.</h1>
+    <p class="cover-lede">С нашим вторым Новым годом вместе.<br>Пусть эта маленькая история напомнит,<br>как сильно я хочу быть рядом.</p>
+    <button class="button button-primary magnetic" id="enter"><span>Перевернуть страницу</span><b>↗</b></button>
+    <div class="cover-footnote"><span>V. → A.</span><span>ONE STORY · TWO HEARTS · ONE WINTER SKY</span></div>
+  </div>
+  <div class="cover-tree-wrap"><div class="tree-aura"></div><img class="cover-tree" src="assets/christmas-tree-premium.png" alt="Нарядная рождественская ель с бордовыми бантами и подарками"><span class="tree-caption">the most wonderful time of the year</span></div>
+  <div class="cover-letter" aria-hidden="true"><img src="assets/envelope-postcards.png" alt=""><span>открыть<br>с теплом</span></div>
+  <img class="cover-bow" src="assets/velvet-bow.png" alt="" aria-hidden="true"><img class="cover-candy" src="assets/candy-cane.png" alt="" aria-hidden="true">
+  <div class="cover-bottom"><span>SCROLL TO ENTER</span><span class="scroll-line"></span><span>✧</span></div>
+  <div class="cover-side-note">A LITTLE MAGIC IS WAITING FOR YOU</div>
+</section>
+
+<main id="world" class="world" aria-hidden="true">
+<header class="site-header"><a class="brand" href="#home" aria-label="В начало">A<span>✦</span>V <small>OUR LITTLE WINTER FAIRYTALE</small></a><nav><a href="#globe-section">Наша сказка</a><a href="#wonders">Маленькие чудеса</a><a href="#letter-section">Письмо</a></nav><div class="header-actions"><button class="music-toggle" id="musicToggle"><span class="eq"><i></i><i></i><i></i><i></i></span><span id="musicText">ВКЛЮЧИТЬ МУЗЫКУ</span></button><span class="header-year">2026 — 2027</span></div></header>
+
+<section class="intro-hero" id="home">
+  <div class="hero-backdrop"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-starfield" aria-hidden="true"></div></div>
+  <div class="hero-copy reveal"><p class="eyebrow">✧ A NEW YEAR · OUR LITTLE STORY ✧</p><p class="hero-script">Моя любимая принцесса</p><h2>Пусть эта зима<br>станет <em>нашей сказкой.</em></h2><p class="hero-text">Для тебя я собрала маленький мир — с огоньками, письмами,<br>желаниями и чудесами, которые хочется разделить именно с тобой.</p><div class="hero-actions"><a class="button button-primary magnetic" href="#globe-section">Войти в нашу историю <b>↘</b></a><span class="hero-caption-note">MADE WITH LOVE · FROM V. TO A.</span></div>
+  <div class="new-year-note" aria-label="Новый год уже наступил"><span>✦</span><b>THE NEW YEAR IS HERE</b><i>2027</i><span>✦</span></div></div>
+  <div class="hero-stilllife" aria-hidden="true"><img class="hero-holly" src="assets/holly-sprig.png"><img class="hero-baubles" src="assets/baubles.png"><img class="hero-gift" src="assets/gift-stack.png"><div class="hero-candle"></div><span class="hero-spark spark-a">✧</span><span class="hero-spark spark-b">✦</span></div>
+  <div class="hero-bottom-rule"><span>01</span><i></i><span>THE STORY BEGINS HERE</span><i></i><span>✦</span></div>
+</section>
+
+<section class="globe-section section-pad" id="globe-section">
+  <div class="section-heading reveal"><p class="eyebrow">THE HEART OF OUR LITTLE WORLD</p><h2>Два маленьких чуда.<br><em>Одно общее небо.</em></h2><p>Встряхни снежный шар, чтобы разбудить метель.<br>А потом попробуй слегка повернуть его мышкой.</p></div>
+  <div class="globe-stage reveal" id="globeStage">
+    <div class="globe-light light-left"></div><div class="globe-light light-right"></div>
+    <img class="globe-garland" src="assets/pine-garland.png" alt="" aria-hidden="true"><img class="globe-lantern" src="assets/storybook-lantern.png" alt="Винтажный рождественский фонарь с тёплой свечой" aria-hidden="true"><img class="globe-gift" src="assets/storybook-gifts.png" alt="Праздничные подарки в красной и зелёной бумаге" aria-hidden="true"><img class="globe-bow" src="assets/storybook-bow.png" alt="Бордовый рождественский бант" aria-hidden="true">
+    <button class="globe-control" id="globe" aria-label="Встряхнуть снежный шар"><img src="assets/snow-globe-puppies.png" alt="Два маленьких щенка в праздничном снежном шаре"><canvas id="globeSnow"></canvas><span class="globe-glint glint-one">✧</span><span class="globe-glint glint-two">✦</span></button>
+    <div class="globe-side-note note-left"><span>✦</span><b>OUR LITTLE<br>WINTER WORLD</b><small>EST. 25 OCT 2025</small></div>
+    <div class="globe-side-note note-right"><span>✧</span><b>WHEREVER WE ARE,<br>UNDER ONE SKY</b><small>ALWAYS YOURS · V.</small></div>
+    <div class="globe-base-caption">TWO LITTLE PUPPIES <i>·</i> ONE WINTER SKY</div>
+    <div class="globe-prompt">нажми или потяни шар, чтобы закружить снег <span>↗</span></div>
+  </div>
+</section>
+
+<section class="wonders" id="wonders">
+ <div class="wonders-head reveal"><div><p class="eyebrow">A COLLECTION OF LITTLE WONDERS</p><h2>Пять дверей<br><em>в нашу зиму.</em></h2></div><p>Не нужно торопиться.<br>В каждой комнате спрятано<br>что-то только для тебя.</p></div>
+ <div class="wonder-layout">
+  <button class="wonder wonder-mail reveal" data-open="postcard"><span class="wonder-no">01 / THE POST OFFICE</span><div class="mail-scene"><img class="mail-envelope" src="assets/envelope-postcards.png" alt=""><span class="mail-wax" role="button" tabindex="0" aria-label="Открыть письмо с новогодним пожеланием">❄</span></div><span class="wonder-copy"><b>Почта желаний</b><small>Одно письмо, которое всегда найдёт дорогу.</small><i>ОТКРЫТЬ ПИСЬМО ↗</i></span><span class="wonder-corner">✦</span></button>
+  <button class="wonder wonder-tree reveal" data-open="tree"><span class="wonder-no">02 / THE WISHING TREE</span><div class="wish-tree-scene"><img src="assets/christmas-tree-premium.png" alt=""><span class="tree-star star-a">✦</span><span class="tree-star star-b">✧</span><span class="tree-star star-c">✦</span></div><span class="wonder-copy"><b>Ёлка желаний</b><small>Оставь мечту среди золотых огоньков.</small><i>ЗАГАДАТЬ ЖЕЛАНИЕ ↗</i></span></button>
+  <button class="wonder wonder-stars reveal" data-open="stars"><span class="wonder-no">03 / UNDER THE SAME SKY</span><div class="constellation-art"><img class="sky-medallion" src="assets/same-sky-artwork.png" alt="Глубокое фиолетовое звёздное небо с золотыми подвесными звёздами"><svg viewBox="0 0 420 260" aria-hidden="true"><path d="M72 168 L130 72 L190 128 L258 48 L330 112 L366 190"/><path d="M130 72 L258 48 M190 128 L330 112"/></svg><span class="constellation-star s1">✦</span><span class="constellation-star s2">✧</span><span class="constellation-star s3">✦</span><span class="constellation-star s4">✧</span><span class="constellation-star s5">✦</span><div class="constellation-label">A & V <small>ONE CONSTELLATION</small></div></div><span class="wonder-copy"><b>Под одним небом</b><small>Две звезды, которые всегда найдут друг друга.</small><i>НАЙТИ СОЗВЕЗДИЕ ↗</i></span></button>
+  <button class="wonder wonder-cafe reveal" data-open="cocoa"><span class="wonder-no">04 / THE LITTLE CAFÉ</span><div class="cafe-art"><span class="cafe-halo" aria-hidden="true"></span><img class="cafe-mug" src="assets/christmas-mug.png" alt="Красная чашка горячего какао со снежинкой"><span class="steam steam-one"></span><span class="steam steam-two"></span><img class="cafe-cinnamon" src="assets/orange-cinnamon.png" alt="Апельсин и палочки корицы"></div><span class="wonder-copy"><b>Кафе у камина</b><small>Какао, корица и один очень тёплый вечер.</small><i>ЗАГЛЯНУТЬ ВНУТРЬ ↗</i></span></button>
+  <button class="wonder wonder-music reveal" data-open="musicbox"><span class="wonder-no">05 / THE MUSIC ROOM</span><div class="music-art"><div class="music-disc"><span>♫</span></div><img src="assets/velvet-bow.png" alt=""><div class="music-notes">♪　 ♫　 ✧</div></div><span class="wonder-copy"><b>Музыкальная шкатулка</b><small>Мелодия, под которую начинается наша сказка.</small><i>ПОСЛУШАТЬ ↗</i></span></button>
+ </div>
+</section>
+
+<section class="scroll-story section-pad" id="story">
+ <div class="story-image-wrap reveal"><img src="assets/storybook-cover.png" alt="Зимняя сказочная деревня вокруг снежного шара"><span class="story-image-label">A WINTER MEMORY IN THE MAKING</span></div>
+ <div class="story-copy reveal"><p class="eyebrow">A STORY STILL BEING WRITTEN</p><h2>Самые красивые<br>страницы <em>ещё впереди.</em></h2><p>Мы пока не гуляли по этим заснеженным улицам и не грелись в маленьком кафе у окна. Но я очень хочу, чтобы однажды у нас появились такие вечера — настоящие, наши, наполненные смехом, огоньками и маленькими традициями.</p><p>А пока я оставляю здесь место для всего, что мы ещё обязательно проживём.</p><div class="story-sign">V. <span>✦</span> A.</div></div>
+</section>
+
+<section class="letter-section" id="letter-section">
+ <div class="letter-backdrop"></div><div class="letter-inner reveal"><div class="letter-art"><img class="letter-sprig" src="assets/holly-sprig.png" alt=""><button class="letter-envelope" id="openLetter" aria-label="Открыть письмо"><img class="letter-envelope-art" src="assets/envelope-postcards.png" alt="Конверт с рождественскими открытками"><span>FOR MY DEAREST</span></button><p class="letter-under-caption">A little note, wrapped in winter magic</p><img class="letter-bow-small" src="assets/cream-bow.png" alt="Небольшой кремовый праздничный бант" aria-hidden="true"></div><div class="letter-copy"><p class="eyebrow">SEALED WITH ALL MY LOVE</p><h2>Одно письмо.<br><em>Только для тебя.</em></h2><p>Я не умею упаковывать чувства в коробочки, поэтому собрала для тебя целую историю. Но самое важное всё равно осталось в этих нескольких строках.</p><button class="button button-light magnetic" data-open="letter">Прочитать моё письмо <b>↗</b></button><div class="letter-sign">твоя V. <span>♡</span></div></div></div>
+</section>
+
+<section class="wishes-section section-pad" id="wishes"><div class="wishes-copy reveal"><p class="eyebrow">A WISH FOR THE NEW YEAR</p><h2>Пусть у тебя<br>сбудется <em>самое важное.</em></h2><p>Здесь можно оставить желание, которое ты хочешь взять с собой в 2027 год. Оно останется в этой маленькой истории.</p><button class="button button-primary magnetic" data-open="wish">Загадать желание <b>✧</b></button></div><div class="wish-display reveal"><img class="wish-evergreen-decor" src="assets/winter-evergreen-sprig.png" alt="" aria-hidden="true"><button class="wish-figure" data-open="wish" aria-label="Открыть место для новогоднего желания"><span class="nutcracker-aura"></span><img src="assets/storybook-nutcracker.png" alt="Сказочный рождественский Щелкунчик в красном мундире"><span class="nutcracker-caption">A LITTLE WISH KEEPER <i>✦</i></span></button><img class="wish-heart-decor" src="assets/emerald-heart-ornament.png" alt="" aria-hidden="true"></div></section>
+
+<section class="finale" id="finale"><div class="finale-stars" aria-hidden="true"></div><div class="finale-wreath"><img src="assets/wreath.png" alt="Рождественский венок из хвои и ягод"><img class="finale-bow" src="assets/velvet-bow.png" alt=""></div><p class="eyebrow">WHEN THE CLOCK STRIKES TWELVE</p><h2>С Новым годом,<br><em>моя любимая.</em></h2><p>Пусть этот год будет к тебе бережным.<br>А однажды — пусть все наши желания окажутся<br>не на страницах сказки, а рядом друг с другом.</p><button class="button button-primary magnetic" data-open="final">Открыть последнее послание <b>✦</b></button><div class="finale-sign">С любовью, V.</div></section>
+<footer><span>A <i>✦</i> V</span><span>OUR LITTLE WINTER FAIRYTALE · 2026—2027</span><button id="toTop">НАВЕРХ ↑</button></footer>
+</main>
+
+<div class="modal-backdrop" id="modal" aria-hidden="true"><article class="story-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="closeModal" aria-label="Закрыть">×</button><div class="modal-art" id="modalArt"><span>✧</span></div><div class="modal-copy"><p class="eyebrow" id="modalKicker">A LITTLE SECRET</p><h2 id="modalTitle">Письмо для тебя</h2><div class="modal-divider">❦ <i>✦</i> ❦</div><div class="modal-body" id="modalBody"></div><div id="modalExtra"></div><button class="modal-back" id="modalBack">Вернуться в нашу сказку <span>↗</span></button></div></article></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="content.js"></script><script src="app.js"></script>
+</body></html>
